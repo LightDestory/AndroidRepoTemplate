@@ -5,7 +5,7 @@ buildscript {
     }
     dependencies {
         // Keep this in sync with the Kotlin version in gradle/libs.versions.toml.
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
     }
 }
 
